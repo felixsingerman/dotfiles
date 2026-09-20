@@ -1,0 +1,10 @@
+# never commit keys or secrets, even by accident
+home/.ssh/id_*
+home/.ssh/*.pem
+home/.ssh/known_hosts
+*.key
+*.p12
+.env
+.env.*
+home/.claude/*
+!home/.claude/settings.json
