@@ -32,7 +32,7 @@
     "firebase@claude-plugins-official": true
   },
   "modelSettings": {
-    "claude-opus-5": {
+    "claude-opus-5-5": {
       "effortLevel": "xhigh"
     }
   },
